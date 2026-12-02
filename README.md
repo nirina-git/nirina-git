@@ -1,6 +1,6 @@
-## Hi there 👋 Je suis Nirina
+## Elo, je suis Nirina
 
-🌍 Développeur web passionné par la simplicité, l’accessibilité et l’impact réel.
+🌍 Développeur web / vibes coder passionné par la simplicité et l’accessibilité.
 
 ## 🔗 Me retrouver
 
